@@ -2,9 +2,70 @@
   "schemaVersion": 1,
   "game": "frontier-td",
   "component": "server",
-  "version": null,
-  "releaseTag": null,
-  "releaseUrl": null,
-  "updatedAt": null,
-  "assets": []
+  "version": "0.1.0",
+  "releaseTag": "frontier-td-server-v0.1.0",
+  "releaseUrl": "https://github.com/lbtcgames/downloads/releases/tag/frontier-td-server-v0.1.0",
+  "updatedAt": "2026-12-26T22:36:09.359Z",
+  "assets": [
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "archive": "zip",
+      "filename": "frontier-server-windows-x64.zip",
+      "executable": "frontier-server-windows-x64.exe",
+      "size": 38995744,
+      "sha256": "da5ec4a204801f8ef9f683c3ab93e1b4f912330d44e23d1f6de34938bb5e11c2",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-windows-x64.zip"
+    },
+    {
+      "platform": "windows",
+      "arch": "arm64",
+      "archive": "zip",
+      "filename": "frontier-server-windows-arm64.zip",
+      "executable": "frontier-server-windows-arm64.exe",
+      "size": 34528979,
+      "sha256": "09e8007fb80d5fb78888510ae2bf3bdfb9e02a2d74e39f195567496914341d56",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-windows-arm64.zip"
+    },
+    {
+      "platform": "linux",
+      "arch": "x64",
+      "archive": "zip",
+      "filename": "frontier-server-linux-x64.zip",
+      "executable": "frontier-server-linux-x64",
+      "size": 48386080,
+      "sha256": "a827fe3b5d7cca00ae1fd869387bab1f27ce36074a49b708afb267744b030fb6",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-linux-x64.zip"
+    },
+    {
+      "platform": "linux",
+      "arch": "arm64",
+      "archive": "zip",
+      "filename": "frontier-server-linux-arm64.zip",
+      "executable": "frontier-server-linux-arm64",
+      "size": 47677369,
+      "sha256": "d92e5a71b60fd62c7bda8a2f1a21411d97a1e20bb413bbf626d725967e1af4b5",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-linux-arm64.zip"
+    },
+    {
+      "platform": "macos",
+      "arch": "x64",
+      "archive": "zip",
+      "filename": "frontier-server-macos-x64.zip",
+      "executable": "frontier-server-macos-x64",
+      "size": 46439657,
+      "sha256": "29503b7875a5d4fb678285e0861207509377b9ffca7b515089fb5cf297be4f9f",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-macos-x64.zip"
+    },
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "archive": "zip",
+      "filename": "frontier-server-macos-arm64.zip",
+      "executable": "frontier-server-macos-arm64",
+      "size": 44044503,
+      "sha256": "d690a676c20f6e92cf322c93f0a9ac3ee8711aaef1d863d4008a1225e7b0cd30",
+      "url": "https://github.com/lbtcgames/downloads/releases/download/frontier-td-server-v0.1.0/frontier-server-macos-arm64.zip"
+    }
+  ]
 }
